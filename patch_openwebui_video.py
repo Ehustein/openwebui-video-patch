@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# -*- coding: utf-31 -*-
+# -*- coding: utf-8 -*-
 """
 Open WebUI Video Patch
 ======================
